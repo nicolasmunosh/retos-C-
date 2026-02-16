@@ -1,0 +1,14 @@
+C:\Users\IK\Desktop\pruebaC#\bin\Debug\net10.0\pruebaC#.exe
+C:\Users\IK\Desktop\pruebaC#\bin\Debug\net10.0\pruebaC#.deps.json
+C:\Users\IK\Desktop\pruebaC#\bin\Debug\net10.0\pruebaC#.runtimeconfig.json
+C:\Users\IK\Desktop\pruebaC#\bin\Debug\net10.0\pruebaC#.dll
+C:\Users\IK\Desktop\pruebaC#\bin\Debug\net10.0\pruebaC#.pdb
+C:\Users\IK\Desktop\pruebaC#\obj\Debug\net10.0\pruebaC#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IK\Desktop\pruebaC#\obj\Debug\net10.0\pruebaC#.AssemblyInfoInputs.cache
+C:\Users\IK\Desktop\pruebaC#\obj\Debug\net10.0\pruebaC#.AssemblyInfo.cs
+C:\Users\IK\Desktop\pruebaC#\obj\Debug\net10.0\pruebaC#.csproj.CoreCompileInputs.cache
+C:\Users\IK\Desktop\pruebaC#\obj\Debug\net10.0\pruebaC#.dll
+C:\Users\IK\Desktop\pruebaC#\obj\Debug\net10.0\refint\pruebaC#.dll
+C:\Users\IK\Desktop\pruebaC#\obj\Debug\net10.0\pruebaC#.pdb
+C:\Users\IK\Desktop\pruebaC#\obj\Debug\net10.0\pruebaC#.genruntimeconfig.cache
+C:\Users\IK\Desktop\pruebaC#\obj\Debug\net10.0\ref\pruebaC#.dll
